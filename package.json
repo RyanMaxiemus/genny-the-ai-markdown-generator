@@ -374,7 +374,7 @@
     "tinyexec": "^0.3.2",
     "tinyglobby": "^0.2.15",
     "tinyrainbow": "^3.0.3",
-    "tmp": "^0.2.5",
+    "tmp": "^0.2.7",
     "tmp-promise": "^3.0.3",
     "trim-lines": "^3.0.1",
     "trough": "^2.2.0",
