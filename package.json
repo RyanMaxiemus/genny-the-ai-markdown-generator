@@ -142,7 +142,7 @@
     "get-intrinsic": "^1.3.0",
     "get-proto": "^1.0.1",
     "get-stream": "^5.2.0",
-    "glob": "^7.2.3",
+    "glob": "^14.0.6",
     "glob-parent": "^6.0.2",
     "global-agent": "^3.0.0",
     "globals": "^14.0.0",
