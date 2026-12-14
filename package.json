@@ -16,7 +16,7 @@
     "ansi-regex": "^5.0.1",
     "ansi-styles": "^4.3.0",
     "app-builder-bin": "^5.0.0-alpha.12",
-    "app-builder-lib": "^26.0.12",
+    "app-builder-lib": "^26.15.0",
     "argparse": "^2.0.1",
     "assertion-error": "^2.0.1",
     "async": "^3.2.6",
