@@ -333,7 +333,7 @@
     "sanitize-filename": "^1.6.3",
     "sax": "^1.4.1",
     "scheduler": "^0.27.0",
-    "semver": "^6.3.1",
+    "semver": "^6.3.2",
     "semver-compare": "^1.0.0",
     "serialize-error": "^7.0.1",
     "shebang-command": "^2.0.0",
