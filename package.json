@@ -161,7 +161,7 @@
     "hosted-git-info": "^4.1.0",
     "html-url-attributes": "^3.0.1",
     "html-void-elements": "^3.0.0",
-    "http-cache-semantics": "^4.2.0",
+    "http-cache-semantics": "^4.3.0",
     "http-proxy-agent": "^7.0.2",
     "http2-wrapper": "^1.0.3",
     "https-proxy-agent": "^7.0.6",
